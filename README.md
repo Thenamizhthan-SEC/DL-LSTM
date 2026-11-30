@@ -48,11 +48,12 @@ Evaluate model accuracy, plot loss curves, and visualize predictions on a sample
 
 ## PROGRAM
 
-### Name: Ragul.K
+### Name: Thenamizhthan V
 
-### Register Number: 212224040258
+### Register Number: 212225240175
 
-```python
+```
+python
 import pandas as pd
 import torch
 import torch.nn as nn
